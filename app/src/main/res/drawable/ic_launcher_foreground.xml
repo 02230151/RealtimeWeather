@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Background circle -->
+    <path
+        android:fillColor="#AEEFF9"
+        android:pathData="M54,0a54,54 0 1,0 0,108a54,54 0 1,0 0,-108" />
+
+    <!-- Sun -->
+    <path
+        android:fillColor="#FFD166"
+        android:pathData="M75,33a12,12 0 1,0 0,24a12,12 0 1,0 0,-24" />
+
+    <!-- Cloud -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M40,70
+            c-7,0 -12,-5 -12,-11
+            c0,-5 4,-9 9,-10
+            c1,-6 7,-10 13,-10
+            c6,0 12,4 13,10
+            c5,0 9,4 9,9
+            c0,6 -5,12 -12,12z" />
+
+</vector>

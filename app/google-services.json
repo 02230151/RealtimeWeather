@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "310532034024",
+    "project_id": "weather-39d2b",
+    "storage_bucket": "weather-39d2b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:310532034024:android:855fb26ef6b0c59f6d685d",
+        "android_client_info": {
+          "package_name": "com.example.weather"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDfqieSrbulpsBpzkOFc2CxNQthp18O87Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
